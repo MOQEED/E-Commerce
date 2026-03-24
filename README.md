@@ -224,16 +224,20 @@ shopme/
 
 ## Live Demo & Deployment Links
 
-🚀 **Deployment Link (Main)**: [ShopEase Main - Vercel](https://shopme-ecommerce.vercel.app)
+🚀 **Production Link (Main)**: [ShopEase - Vercel](https://shopme-ecommerce.vercel.app)
 
-🧪 **Deployment Link (Mock)**: [ShopEase Mock/Staging - Netlify](https://shopme-ecommerce-staging.netlify.app)
+📱 **Local Development (Mock)**: 
+```bash
+npm run dev
+```
+Available at `http://localhost:5174`
 
 ### Deployment Details
-- **Main Branch Deployment**: Automatically deployed from `main` branch on Vercel
-- **Staging Branch Deployment**: Automatically deployed from `develop` branch on Netlify for testing
-- **Database**: FakeStore API (https://fakestoreapi.com)
-- **CDN**: Vercel Edge Network & Netlify CDN
-- **CI/CD**: Automated deployments on each push
+- **Production**: Automatically deployed from `main` branch on Vercel
+- **Data Source**: FakeStore API (https://fakestoreapi.com)
+- **Hosting**: Vercel Edge Network with global CDN
+- **CI/CD**: Automated deployments on each push to GitHub
+- **Local Testing**: Run `npm run dev` for local mock/development environment
 
 ## Environment Variables
 
