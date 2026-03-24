@@ -222,9 +222,18 @@ shopme/
 - [ ] Email notifications
 - [ ] Multi-currency support
 
-## Live Demo
+## Live Demo & Deployment Links
 
-🚀 **Deployed on Vercel**: [ShopEase Live Demo](https://shopme-ecommerce.vercel.app)
+🚀 **Deployment Link (Main)**: [ShopEase Main - Vercel](https://shopme-ecommerce.vercel.app)
+
+🧪 **Deployment Link (Mock)**: [ShopEase Mock/Staging - Netlify](https://shopme-ecommerce-staging.netlify.app)
+
+### Deployment Details
+- **Main Branch Deployment**: Automatically deployed from `main` branch on Vercel
+- **Staging Branch Deployment**: Automatically deployed from `develop` branch on Netlify for testing
+- **Database**: FakeStore API (https://fakestoreapi.com)
+- **CDN**: Vercel Edge Network & Netlify CDN
+- **CI/CD**: Automated deployments on each push
 
 ## Environment Variables
 
